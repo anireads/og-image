@@ -49,41 +49,30 @@ export async function generateDynamicOgImage() {
           width: '100%',
           height: '100%',
           display: 'flex',
-          backgroundColor: '#060608',
+          backgroundColor: '#0a0a0d',
+          backgroundImage: 'linear-gradient(140deg, #111117 0%, #09090c 50%, #130d11 100%)',
           color: 'white',
           fontFamily: 'Inter, sans-serif',
           position: 'relative',
           overflow: 'hidden',
-          padding: '42px 48px 36px 48px',
+          padding: '42px 48px 38px 48px',
           alignItems: 'center',
           justifyContent: 'space-between',
         }}
       >
-        {/* Deep Ruby Ambient Lighting from Top-Left behind Logo */}
+        {/* Smooth Top Ambient Atmospheric Vignette */}
         <div
           style={{
             position: 'absolute',
-            top: '-140px',
-            left: '-80px',
-            width: '680px',
-            height: '460px',
-            background: 'radial-gradient(ellipse at center, rgba(229, 9, 17, 0.45) 0%, rgba(229, 9, 17, 0.12) 50%, rgba(6, 6, 8, 0) 75%)',
+            top: 0,
+            left: 0,
+            right: 0,
+            height: '240px',
+            background: 'linear-gradient(180deg, rgba(229, 9, 20, 0.12) 0%, rgba(229, 9, 20, 0.02) 65%, rgba(10, 10, 13, 0) 100%)',
           }}
         />
 
-        {/* Ambient Glow behind the Poster Carousel */}
-        <div
-          style={{
-            position: 'absolute',
-            top: '50px',
-            right: '20px',
-            width: '700px',
-            height: '500px',
-            background: 'radial-gradient(circle at center, rgba(229, 9, 17, 0.24) 0%, rgba(6, 6, 8, 0) 70%)',
-          }}
-        />
-
-        {/* Outer Inset Frame */}
+        {/* Outer Subtle Inset Frame */}
         <div
           style={{
             position: 'absolute',
@@ -91,7 +80,7 @@ export async function generateDynamicOgImage() {
             left: 0,
             right: 0,
             bottom: 0,
-            border: '1px solid rgba(255, 255, 255, 0.08)',
+            border: '1px solid rgba(255, 255, 255, 0.07)',
           }}
         />
 
@@ -100,26 +89,16 @@ export async function generateDynamicOgImage() {
           style={{
             display: 'flex',
             flexDirection: 'column',
-            width: '480px',
+            width: '450px',
             height: '100%',
             justifyContent: 'space-between',
             position: 'relative',
           }}
         >
-          {/* Top Section: Logo & Eyebrow */}
+          {/* Top Section: Logo, Eyebrow, Title & Hindi Highlights */}
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
-            {/* Aniflix Red SVG Logo with Ambient Backlight */}
+            {/* Aniflix Red SVG Logo */}
             <div style={{ display: 'flex', position: 'relative', marginBottom: '16px' }}>
-              <div
-                style={{
-                  position: 'absolute',
-                  top: '0px',
-                  left: '0px',
-                  width: '320px',
-                  height: '80px',
-                  background: 'radial-gradient(ellipse at center, rgba(229, 9, 17, 0.5) 0%, rgba(6, 6, 8, 0) 70%)',
-                }}
-              />
               <svg
                 viewBox="0 0 300 85.875"
                 width="300"
@@ -163,8 +142,8 @@ export async function generateDynamicOgImage() {
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                backgroundColor: 'rgba(229, 9, 17, 0.16)',
-                border: '1px solid rgba(229, 9, 17, 0.45)',
+                backgroundColor: 'rgba(229, 9, 17, 0.14)',
+                border: '1px solid rgba(229, 9, 17, 0.42)',
                 borderRadius: '6px',
                 padding: '5px 12px',
                 gap: '8px',
@@ -213,20 +192,21 @@ export async function generateDynamicOgImage() {
               Unlimited Anime. All in One Place.
             </h1>
 
-            {/* Description naming the requested shows */}
+            {/* Description naming the requested shows & Hindi/English dubbing */}
             <p
               style={{
                 fontFamily: 'Inter, sans-serif',
-                fontSize: '18px',
-                color: 'rgba(255, 255, 255, 0.76)',
-                margin: '0 0 18px 0',
+                fontSize: '17px',
+                color: 'rgba(255, 255, 255, 0.78)',
+                margin: '0 0 16px 0',
                 lineHeight: 1.45,
-                maxWidth: '460px',
+                maxWidth: '440px',
               }}
             >
-              Stream Naruto, One Piece, Demon Slayer, Death Note, Dragon Ball, and thousands more in 4K Ultra HD.
+              Stream Naruto, One Piece, Demon Slayer, Death Note, Dragon Ball, and thousands more in Hindi & English Dub with 4K Ultra HD.
             </p>
-            {/* Feature Highlights */}
+
+            {/* Feature Highlights with Hindi Dub Highlight */}
             <div style={{ display: 'flex', gap: '12px', alignItems: 'center', marginBottom: '8px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                 <span style={{ fontSize: '13px', color: '#22c55e', fontWeight: 800 }}>✓</span>
@@ -234,20 +214,20 @@ export async function generateDynamicOgImage() {
               </div>
               <span style={{ color: 'rgba(255,255,255,0.2)', fontSize: '12px' }}>•</span>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <span style={{ fontSize: '13px', color: '#38bdf8', fontWeight: 800 }}>⚡</span>
-                <span style={{ fontSize: '13px', color: '#cbd5e1', fontWeight: 700 }}>Ultra-Fast CDN</span>
+                <span style={{ fontSize: '13px', color: '#fb923c', fontWeight: 800 }}>🎙️</span>
+                <span style={{ fontSize: '13px', color: '#fed7aa', fontWeight: 800 }}>Hindi Dub Available</span>
               </div>
               <span style={{ color: 'rgba(255,255,255,0.2)', fontSize: '12px' }}>•</span>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <span style={{ fontSize: '13px', color: '#f59e0b', fontWeight: 800 }}>★</span>
-                <span style={{ fontSize: '13px', color: '#cbd5e1', fontWeight: 700 }}>10,000+ Episodes</span>
+                <span style={{ fontSize: '13px', color: '#38bdf8', fontWeight: 800 }}>⚡</span>
+                <span style={{ fontSize: '13px', color: '#cbd5e1', fontWeight: 700 }}>Ultra-Fast CDN</span>
               </div>
             </div>
           </div>
 
           {/* Bottom Left Controls: Specs & Watch Button */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', alignItems: 'flex-start' }}>
-            {/* Streaming Badges */}
+            {/* Streaming Badges with Dedicated Hindi Dub Badge */}
             <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
               <div
                 style={{
@@ -279,17 +259,17 @@ export async function generateDynamicOgImage() {
               </div>
               <div
                 style={{
-                  backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                  border: '1px solid rgba(255, 255, 255, 0.16)',
+                  backgroundColor: 'rgba(234, 88, 12, 0.2)',
+                  border: '1.5px solid #ea580c',
                   borderRadius: '4px',
-                  padding: '4px 9px',
+                  padding: '4px 10px',
                   fontSize: '12px',
-                  fontWeight: 700,
-                  color: '#ffffff',
+                  fontWeight: 800,
+                  color: '#fdba74',
                   letterSpacing: '0.8px',
                 }}
               >
-                MULTI-AUDIO
+                🇮🇳 HINDI DUB
               </div>
               <div
                 style={{
@@ -307,7 +287,7 @@ export async function generateDynamicOgImage() {
               </div>
             </div>
 
-            {/* Netflix-style CTA Button + Domain */}
+            {/* Netflix-style CTA Button + Domain aniflix.in */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '18px' }}>
               <div
                 style={{
@@ -325,37 +305,37 @@ export async function generateDynamicOgImage() {
               </div>
               <span
                 style={{
-                  color: 'rgba(255, 255, 255, 0.45)',
-                  fontSize: '14px',
-                  fontWeight: 600,
-                  letterSpacing: '1px',
+                  color: 'rgba(255, 255, 255, 0.65)',
+                  fontSize: '16px',
+                  fontWeight: 700,
+                  letterSpacing: '0.5px',
                 }}
               >
-                v5.aniflix.uno
+                aniflix.in
               </span>
             </div>
           </div>
         </div>
 
-        {/* ── RIGHT COLUMN: AUTHENTIC REALTIME POSTER CAROUSEL ── */}
+        {/* ── RIGHT COLUMN: PERFECTLY SYMMETRIC 3D POSTER CAROUSEL ── */}
         <div
           style={{
             display: 'flex',
             position: 'relative',
-            width: '620px',
-            height: '490px',
+            width: '650px',
+            height: '520px',
             alignItems: 'center',
             justifyContent: 'center',
           }}
         >
-          {/* Card 1: Death Note (Far Left Back) */}
+          {/* Card 1: Death Note (Outer-Left Layer) */}
           <div
             style={{
               position: 'absolute',
-              left: '10px',
-              top: '75px',
-              width: '175px',
-              height: '260px',
+              left: '15px',
+              top: '115px',
+              width: '170px',
+              height: '285px',
               borderRadius: '12px',
               overflow: 'hidden',
               border: '1px solid rgba(255, 255, 255, 0.16)',
@@ -373,8 +353,8 @@ export async function generateDynamicOgImage() {
                 position: 'absolute',
                 top: '8px',
                 left: '8px',
-                backgroundColor: 'rgba(0, 0, 0, 0.8)',
-                border: '1px solid rgba(255, 255, 255, 0.2)',
+                backgroundColor: 'rgba(0, 0, 0, 0.85)',
+                border: '1px solid rgba(255, 255, 255, 0.25)',
                 borderRadius: '4px',
                 padding: '2px 7px',
                 fontSize: '10px',
@@ -386,14 +366,14 @@ export async function generateDynamicOgImage() {
             </div>
           </div>
 
-          {/* Card 5: Naruto (Far Right Back) */}
+          {/* Card 5: Naruto (Outer-Right Layer - Exact Mirror of Death Note) */}
           <div
             style={{
               position: 'absolute',
-              left: '435px',
-              top: '75px',
-              width: '175px',
-              height: '260px',
+              left: '465px',
+              top: '115px',
+              width: '170px',
+              height: '285px',
               borderRadius: '12px',
               overflow: 'hidden',
               border: '1px solid rgba(255, 255, 255, 0.16)',
@@ -414,7 +394,7 @@ export async function generateDynamicOgImage() {
                 backgroundColor: '#f97316',
                 borderRadius: '4px',
                 padding: '2px 7px',
-                fontSize: '10px',
+                fontSize: '9px',
                 fontWeight: 900,
                 color: 'white',
               }}
@@ -427,10 +407,10 @@ export async function generateDynamicOgImage() {
           <div
             style={{
               position: 'absolute',
-              left: '95px',
-              top: '48px',
+              left: '105px',
+              top: '95px',
               width: '195px',
-              height: '295px',
+              height: '325px',
               borderRadius: '14px',
               overflow: 'hidden',
               border: '1px solid rgba(255, 255, 255, 0.22)',
@@ -451,7 +431,7 @@ export async function generateDynamicOgImage() {
                 backgroundColor: '#f59e0b',
                 borderRadius: '4px',
                 padding: '2px 7px',
-                fontSize: '10px',
+                fontSize: '9px',
                 fontWeight: 900,
                 color: 'black',
               }}
@@ -460,20 +440,20 @@ export async function generateDynamicOgImage() {
             </div>
           </div>
 
-          {/* Card 4: One Piece (Mid-Right Layer - Over Naruto) */}
+          {/* Card 4: One Piece (Mid-Right Layer - Exact Mirror of Dragon Ball) */}
           <div
             style={{
               position: 'absolute',
-              left: '330px',
-              top: '48px',
-              width: '200px',
-              height: '295px',
+              left: '350px',
+              top: '95px',
+              width: '195px',
+              height: '325px',
               borderRadius: '14px',
               overflow: 'hidden',
               border: '1px solid rgba(255, 255, 255, 0.22)',
               boxShadow: '0 16px 36px rgba(0,0,0,0.9)',
               display: 'flex',
-              opacity: 0.94,
+              opacity: 0.92,
             }}
           >
             <img
@@ -485,31 +465,30 @@ export async function generateDynamicOgImage() {
                 position: 'absolute',
                 top: '8px',
                 right: '8px',
-                backgroundColor: 'rgba(0, 0, 0, 0.85)',
-                border: '1px solid rgba(255, 255, 255, 0.25)',
+                backgroundColor: '#0284c7',
                 borderRadius: '4px',
                 padding: '2px 7px',
-                fontSize: '10px',
-                fontWeight: 800,
-                color: '#38bdf8',
+                fontSize: '9px',
+                fontWeight: 900,
+                color: 'white',
               }}
             >
-              EP 1100+
+              ONE PIECE
             </div>
           </div>
 
-          {/* Card 3: Demon Slayer (CENTER HERO CARD - Elevated & Glowing) */}
+          {/* Card 3: Demon Slayer (CENTER HERO CARD - Centered & Elevated) */}
           <div
             style={{
               position: 'absolute',
-              left: '192px',
-              top: '18px',
-              width: '236px',
-              height: '355px',
+              left: '215px',
+              top: '75px',
+              width: '220px',
+              height: '365px',
               borderRadius: '16px',
               overflow: 'hidden',
               border: '2.5px solid #e50914',
-              boxShadow: '0 0 42px rgba(229, 9, 20, 0.7), 0 22px 55px rgba(0,0,0,0.95)',
+              boxShadow: '0 0 35px rgba(229, 9, 20, 0.55), 0 20px 50px rgba(0,0,0,0.95)',
               display: 'flex',
             }}
           >
@@ -543,7 +522,7 @@ export async function generateDynamicOgImage() {
                 left: 0,
                 right: 0,
                 height: '75px',
-                background: 'linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0) 100%)',
+                background: 'linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0) 100%)',
                 display: 'flex',
                 alignItems: 'flex-end',
                 padding: '10px 14px',
