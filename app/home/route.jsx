@@ -1,1 +1,1 @@
-export { GET, HEAD, OPTIONS } from '../api/home/route';
+export { GET, HEAD } from '../api/home/route';
