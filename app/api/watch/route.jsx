@@ -312,7 +312,7 @@ export async function GET(request) {
             .then(d => d?.data?.[0]?.attributes?.thumbnail?.original || null)
             .catch(() => null)
         : Promise.resolve(null),
-      fetchWithTimeout(`https://v5.aniflix.uno/api/anime/logo?title=${encodeURIComponent(animeTitle)}`, {}, 1800)
+      fetchWithTimeout(`https://aniflix.uno/api/anime/logo?title=${encodeURIComponent(animeTitle)}`, {}, 1800)
         .then(r => r && r.ok ? r.json() : null)
         .then(d => d?.logo || null)
         .catch(() => null),
@@ -334,8 +334,9 @@ export async function GET(request) {
     if (!episodeImage) {
       episodeImage = media?.bannerImage || media?.coverImage?.extraLarge;
     }
-  } catch {
-    return Response.redirect(new URL('https://v5.aniflix.uno/arise.png').toString(), 302);
+  } catch (error) {
+    console.error('Error generating watch OG image:', error);
+    return Response.redirect(new URL('https://aniflix.uno/arise.png').toString(), 302);
   }
 
   const fonts = [];

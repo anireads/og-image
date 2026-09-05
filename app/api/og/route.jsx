@@ -88,7 +88,7 @@ export async function GET(request) {
           const format = media.format ? media.format.replace('_', ' ') : 'TV';
           const year = media.seasonYear || '';
           
-          const logoUrl = `https://v5.aniflix.uno/arise.png`;
+          const logoUrl = `https://aniflix.uno/arise.png`;
           
           const fonts = [];
           if (titleFont) fonts.push({ name: 'Outfit', data: titleFont, weight: 900, style: 'normal' });
@@ -282,6 +282,6 @@ export async function GET(request) {
     return new Response('Not found', { status: 404 });
   } catch (e) {
     // Default redirect to site image
-    return Response.redirect(new URL(`https://v5.aniflix.uno/arise.png`).toString(), 302);
+    return Response.redirect(new URL(`https://aniflix.uno/arise.png`).toString(), 302);
   }
 }
